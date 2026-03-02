@@ -1,0 +1,19 @@
+{
+  "vendors": [
+    {
+      "id": "VENDOR_001",
+      "vendor_name": "[Vendor/supplier name]",
+      "contact_name": "[Your contact]",
+      "email": "[Email]",
+      "phone": "[Phone]",
+      "service": "[What they provide]",
+      "reliability": "HIGH/MEDIUM/LOW",
+      "notes": "[Notes about working with them]",
+      "last_contact_date": "[Date]"
+    }
+  ],
+  "summary": {
+    "total_vendors": 0,
+    "avg_response_time": "N/A"
+  }
+}

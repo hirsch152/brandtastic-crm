@@ -1,0 +1,26 @@
+{
+  "accounts": [
+    {
+      "id": "ACC_001",
+      "company": "[Your existing customer company]",
+      "contact_name": "[Contact name]",
+      "contact_title": "[Title]",
+      "email": "[Email]",
+      "phone": "[Phone]",
+      "city": "[City]",
+      "industry": "High-Tech",
+      "status": "ACTIVE",
+      "date_acquired": "[Date]",
+      "total_orders": 0,
+      "total_revenue": 0,
+      "last_order_date": "[Date]",
+      "last_order_amount": 0,
+      "notes": "[Add notes about the relationship]"
+    }
+  ],
+  "summary": {
+    "total_accounts": 0,
+    "total_revenue": 0,
+    "avg_order_value": 0
+  }
+}

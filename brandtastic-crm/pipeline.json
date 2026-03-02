@@ -1,0 +1,45 @@
+{
+  "pipeline": {
+    "PROSPECT": {
+      "description": "Initial research, contact info gathered",
+      "count": 0,
+      "leads": []
+    },
+    "CONTACTED": {
+      "description": "First email sent, awaiting response",
+      "count": 0,
+      "leads": []
+    },
+    "FOLLOWED_UP": {
+      "description": "Follow-up email sent",
+      "count": 0,
+      "leads": []
+    },
+    "SPEC_SENT": {
+      "description": "Spec sample ordered/sent",
+      "count": 0,
+      "leads": []
+    },
+    "QUALIFIED": {
+      "description": "High engagement, moving toward deal",
+      "count": 0,
+      "leads": []
+    },
+    "CLOSED_WON": {
+      "description": "New customer acquired",
+      "count": 0,
+      "leads": []
+    },
+    "CLOSED_LOST": {
+      "description": "No longer pursuing",
+      "count": 0,
+      "leads": []
+    }
+  },
+  "summary": {
+    "total_leads": 0,
+    "conversion_rate": "0%",
+    "avg_days_to_close": 0,
+    "last_updated": "2026-03-01"
+  }
+}

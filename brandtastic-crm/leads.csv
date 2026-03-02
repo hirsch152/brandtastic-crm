@@ -1,0 +1,2 @@
+id,company,contact_name,contact_title,email,phone,city,industry,status,date_added,first_email_date,first_email_response,follow_up_date,follow_up_response,spec_sample_sent_date,spec_product,notes,last_contact_date,priority,source
+LEAD_001,,,,,,,High-Tech,PROSPECT,,,pending,,pending,,,"[Template row - delete when adding real leads]",,,LOW,

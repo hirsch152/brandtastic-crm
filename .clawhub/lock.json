@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "sonoscli": {
+      "version": "1.0.0",
+      "installedAt": 1772395174576
+    },
+    "macos-calendar": {
+      "version": "1.2.0",
+      "installedAt": 1772395870465
+    },
+    "github": {
+      "version": "1.0.0",
+      "installedAt": 1772413998037
+    }
+  }
+}

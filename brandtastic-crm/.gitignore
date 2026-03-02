@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Sensitive data
+*.key
+*.pem
+.env
+.env.local
+
+# Temp files
+*.tmp
+~*
